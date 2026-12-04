@@ -1,0 +1,37 @@
+# NAME: SystemOTA
+# DESC: 屏蔽 iOS/iPadOS/watchOS/tvOS/audioOS(HomePod)/macOS 系统更新
+
+DOMAIN-SUFFIX,mesu.apple.com
+DOMAIN-SUFFIX,gdmf.apple.com
+DOMAIN,gdmf-ados.apple.com
+DOMAIN,gsra.apple.com
+
+DOMAIN,gg.apple.com
+DOMAIN-SUFFIX,appldnld.apple.com
+DOMAIN,updates.cdn-apple.com
+DOMAIN,updates-http.cdn-apple.com
+
+DOMAIN-SUFFIX,swscan.apple.com
+DOMAIN,skl.apple.com
+DOMAIN,ig.apple.com
+DOMAIN,swcdn.apple.com
+DOMAIN,swdist.apple.com
+DOMAIN,swdownload.apple.com
+
+DOMAIN,mesu.apple.com.akadns.net
+DOMAIN,mesu-cdn.apple.com.akadns.net
+DOMAIN,mesu-cdn.origin-apple.com.akadns.net
+DOMAIN,mesu.g.aaplimg.com
+DOMAIN,gdmf-lb.apple.com.akadns.net
+DOMAIN,gdmf-cdn.apple.com.akadns.net
+DOMAIN,gdmf-cdn.origin-apple.com.akadns.net
+DOMAIN,gdmf.g.aaplimg.com
+DOMAIN,appldnld-lb.apple.com.akadns.net
+DOMAIN,appldnld-cdn.apple.com.akadns.net
+DOMAIN,appldnld-cdn.origin-apple.com.akadns.net
+DOMAIN,appldnld.g.aaplimg.com
+DOMAIN,swscan.apple.com.akadns.net
+DOMAIN,swscan-lb.apple.com.akadns.net
+DOMAIN,swscan-cdn.apple.com.akadns.net
+DOMAIN,swscan-cdn.origin-apple.com.akadns.net
+DOMAIN,swscan.g.aaplimg.com
