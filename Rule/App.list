@@ -14,3 +14,7 @@ PROCESS-NAME,UUBooster
 # Remote Control
 PROCESS-NAME,Splashtop Streamer
 PROCESS-NAME,SRStreamerDaemon
+
+# UniClipboard
+PROCESS-NAME,unicd
+PROCESS-NAME,Unic
