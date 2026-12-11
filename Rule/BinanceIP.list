@@ -1,12 +1,14 @@
 # NAME: BinanceCN
 # DESC: Binance app China-mainland endpoint IPs (must precede China direct rules)
 # SOURCE: Binance public dynamic-config.jwt.json + app HTTPDNS /resolve
-# UPDATED: 2026-12-10 18:04 UTC
-# COUNT: 37
+# UPDATED: 2026-12-11 19:29 UTC
+# COUNT: 40
 # USAGE: RULE-SET,<this file URL>,<PROXY>,no-resolve
 # Regenerate with binance-endpoints.py; do not edit by hand.
-# IP SOURCES: ddr 25, config 12
+# IP SOURCES: ddr 26, config 14
+IP-CIDR,1.12.209.102/32
 IP-CIDR,1.12.209.128/32
+IP-CIDR,1.12.214.33/32
 IP-CIDR,1.12.214.108/32
 IP-CIDR,8.133.231.173/32
 IP-CIDR,39.96.16.38/32
@@ -30,6 +32,7 @@ IP-CIDR,112.74.86.6/32
 IP-CIDR,112.74.86.215/32
 IP-CIDR,112.74.111.231/32
 IP-CIDR,119.23.13.42/32
+IP-CIDR,119.23.62.152/32
 IP-CIDR,119.23.63.226/32
 IP-CIDR,119.23.75.223/32
 IP-CIDR,120.24.233.110/32
