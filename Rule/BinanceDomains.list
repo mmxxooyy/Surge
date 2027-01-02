@@ -1,7 +1,7 @@
 # NAME: BinanceDomains
 # DESC: Binance-owned domains (SNI / HTTP Host matching)
 # SOURCE: Binance public dynamic-config.jwt.json + app HTTPDNS /resolve
-# UPDATED: 2027-01-01 10:59 UTC
+# UPDATED: 2027-01-02 10:18 UTC
 # COUNT: 96
 # USAGE: RULE-SET,<this file URL>,<PROXY>,extended-matching
 # Regenerate with binance-endpoints.py; do not edit by hand.
